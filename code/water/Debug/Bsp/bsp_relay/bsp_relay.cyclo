@@ -1,0 +1,9 @@
+../Bsp/bsp_relay/bsp_relay.c:18:13:Bsp_Relay_WriteOnPin	1
+../Bsp/bsp_relay/bsp_relay.c:24:6:Bsp_Relay_DeenergizeAll	2
+../Bsp/bsp_relay/bsp_relay.c:36:6:Bsp_Relay_PumpSetEnergize	1
+../Bsp/bsp_relay/bsp_relay.c:42:6:Bsp_Relay_ValveSet	2
+../Bsp/bsp_relay/bsp_relay.c:51:6:Bsp_Relay_ValveOpenSingle	3
+../Bsp/bsp_relay/bsp_relay.c:64:6:Bsp_Relay_AllValvesOff	2
+../Bsp/bsp_relay/bsp_relay.c:74:6:Bsp_Relay_ValveOff	1
+../Bsp/bsp_relay/bsp_relay.c:79:6:Bsp_Relay_PumpGetEnergized	1
+../Bsp/bsp_relay/bsp_relay.c:84:6:Bsp_Relay_ValveGetEnergized	2

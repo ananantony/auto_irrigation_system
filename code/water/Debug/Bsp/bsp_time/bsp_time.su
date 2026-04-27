@@ -1,0 +1,2 @@
+../Bsp/bsp_time/bsp_time.c:8:10:Bsp_Time_NowMs	8	static
+../Bsp/bsp_time/bsp_time.c:13:6:Bsp_Time_DelayMs	16	static

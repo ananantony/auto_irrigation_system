@@ -1,0 +1,2 @@
+../App/heartbeat/heartbeat.c:14:6:App_Heartbeat_Init	1
+../App/heartbeat/heartbeat.c:21:6:App_Heartbeat_Tick	3

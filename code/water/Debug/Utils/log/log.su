@@ -1,0 +1,3 @@
+../Utils/log/log.c:13:6:Util_Log_Init	4	static
+../Utils/log/log.c:18:5:Util_Log_Printf	176	static
+../Utils/log/log.c:38:6:Util_Log_RawWrite	16	static

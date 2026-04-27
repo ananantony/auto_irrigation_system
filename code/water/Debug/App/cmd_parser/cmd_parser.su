@@ -1,0 +1,6 @@
+../App/cmd_parser/cmd_parser.c:24:13:App_Cmd_ToLowerInPlace	16	static
+../App/cmd_parser/cmd_parser.c:34:13:App_Cmd_TrimInPlace	32	static
+../App/cmd_parser/cmd_parser.c:64:13:App_Cmd_HandleLine	208	static
+../App/cmd_parser/cmd_parser.c:157:6:App_CmdParser_Init	8	static
+../App/cmd_parser/cmd_parser.c:166:6:App_CmdParser_Tick	24	static
+../App/cmd_parser/cmd_parser.c:216:10:App_CmdParser_CmdErrLongGet	4	static
